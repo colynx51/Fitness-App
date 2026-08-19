@@ -1,0 +1,15 @@
+export const COLORS = {
+  primary: '#FF4B8C',
+  primaryLight: '#FFF0F5',
+  primaryMid: '#FFD6E7',
+  background: '#FFFFFF',
+  card: '#FFF8FB',
+  textPrimary: '#1A1A1A',
+  textSecondary: '#888888',
+  textLight: '#BBBBBB',
+  white: '#FFFFFF',
+  border: '#F5E6ED',
+  success: '#4CAF50',
+  heartFilled: '#FF4B8C',
+  heartEmpty: '#CCCCCC',
+};
