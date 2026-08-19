@@ -16,7 +16,6 @@ export default function WorkoutListScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        {/* ── Header ── */}
         <View style={styles.header}>
           <View>
             <Text style={styles.date}>Thursday, 08 July</Text>
@@ -27,7 +26,7 @@ export default function WorkoutListScreen() {
           </TouchableOpacity>
         </View>
 
-        {/* ── Summary Bar ── */}
+
         <View style={styles.summaryBar}>
           <View style={styles.summaryItem}>
             <Ionicons name="flame" size={18} color={COLORS.primary} />
@@ -48,7 +47,7 @@ export default function WorkoutListScreen() {
           </View>
         </View>
 
-        {/* ── Section Title ── */}
+
         <View style={styles.sectionHeader}>
           <Text style={styles.sectionTitle}>Recent Plans</Text>
           <TouchableOpacity>
@@ -56,7 +55,6 @@ export default function WorkoutListScreen() {
           </TouchableOpacity>
         </View>
 
-        {/* ── Workout Cards ── */}
         {WORKOUTS.map((workout) => (
           <WorkoutCard
             key={workout.id}
@@ -85,7 +83,6 @@ const styles = StyleSheet.create({
     paddingBottom: 40,
   },
 
-  // Header
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -106,7 +103,6 @@ const styles = StyleSheet.create({
     padding: 2,
   },
 
-  // Summary Bar
   summaryBar: {
     backgroundColor: COLORS.primaryLight,
     borderRadius: 18,
@@ -137,7 +133,6 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.primaryMid,
   },
 
-  // Section
   sectionHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',

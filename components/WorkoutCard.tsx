@@ -7,8 +7,8 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { COLORS } from '../constants/colors';
-import { Workout } from '../constants/workouts';
+import { COLORS } from '@/constants/colors';
+import { Workout } from '@/constants/workouts';
 
 type Props = {
   workout: Workout;
@@ -37,20 +37,18 @@ export default function WorkoutCard({ workout, onPress }: Props) {
           />
         </TouchableOpacity>
 
-        {/* Difficulty Badge */}
+
         <View style={styles.badge}>
           <Text style={styles.badgeText}>{workout.difficulty}</Text>
         </View>
       </View>
 
-      {/* Info */}
       <View style={styles.info}>
         <Text style={styles.category}>{workout.category}</Text>
         <Text style={styles.title} numberOfLines={1}>
           {workout.title}
         </Text>
 
-        {/* Stats Row */}
         <View style={styles.statsRow}>
           <View style={styles.stat}>
             <Ionicons name="time-outline" size={14} color={COLORS.primary} />

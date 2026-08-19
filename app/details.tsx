@@ -27,7 +27,6 @@ export default function WorkoutDetailsScreen() {
         contentContainerStyle={styles.content}
         showsVerticalScrollIndicator={false}
       >
-        {/* ── Hero Image ── */}
         <View style={styles.imageContainer}>
           <Image
             source={workout.image}
@@ -36,7 +35,6 @@ export default function WorkoutDetailsScreen() {
           />
           <View style={styles.overlay} />
 
-          {/* Overlay Info */}
           <View style={styles.imageInfo}>
             <View style={styles.badge}>
               <Text style={styles.badgeText}>{workout.category}</Text>
@@ -45,7 +43,6 @@ export default function WorkoutDetailsScreen() {
           </View>
         </View>
 
-        {/* ── Stats Row ── */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <Ionicons name="time" size={22} color={COLORS.primary} />
@@ -71,13 +68,10 @@ export default function WorkoutDetailsScreen() {
           </View>
         </View>
 
-        {/* ── Description ── */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>About this Workout</Text>
           <Text style={styles.description}>{workout.description}</Text>
         </View>
-
-        {/* ── What's Included ── */}
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>What&#39;s Included</Text>
           {[
@@ -96,7 +90,7 @@ export default function WorkoutDetailsScreen() {
           ))}
         </View>
 
-        {/* ── Start / Completed Button ── */}
+
         <TouchableOpacity
           style={[
             styles.startBtn,
@@ -125,7 +119,6 @@ const styles = StyleSheet.create({
   content: { paddingBottom: 40 },
   notFound: { flex: 1, alignItems: 'center', justifyContent: 'center' },
 
-  // Hero
   imageContainer: {
     width: '100%',
     height: 280,
@@ -156,7 +149,6 @@ const styles = StyleSheet.create({
     color: COLORS.white,
   },
 
-  // Stats
   statsRow: {
     flexDirection: 'row',
     justifyContent: 'space-around',
@@ -178,7 +170,6 @@ const styles = StyleSheet.create({
   },
   statLabel: { fontSize: 11, color: COLORS.textSecondary },
 
-  // Section
   section: {
     paddingHorizontal: 20,
     paddingTop: 24,
@@ -216,7 +207,6 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
 
-  // Button
   startBtn: {
     backgroundColor: COLORS.primary,
     marginHorizontal: 20,
